@@ -1,3 +1,5 @@
+
+
 ## GAToolBox
 
 在计算机科学和运筹学中，遗传算法（Genetic Algorithm，GA）是受自然选择过程启发的一种元启发法，它属于进化算法（Evolutionary Algorithms, EA）的一种。 遗传算法依赖于诸如突变，交叉和选择等受生物学启发的操作，其通常用于为优化和搜索问题提供高质量解决方案。
@@ -43,7 +45,7 @@ if __name__ == "__main__":
 运行后可看出遗传算法已找到最优解，现在进行参数讲解：
 - size_pop: 种群大小，默认为10
 - max_gen: 进化代数，默认为200
-- len_chromosome: 染色体长度，默认为16: 
+- len_chromosome: 染色体长度，默认为16
 - max_length: 染色体中位为1个数的最大值，默认与len_chromosome保持一致
 - min_length: 染色体中位为1个数的最小值，默认为0: 
 - p_cross: 两个染色体相互交叉的概率，默认为0.6
